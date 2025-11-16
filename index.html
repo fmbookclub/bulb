@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <img src="pic_bulboff.gif" id="bulbimg">
+    <button> turn on</button>
+
+    <script>
+        const button = document.querySelector("button");
+        const bulbimg = document.getElementById("bulbimg");
+
+        button.addEventListener("click", function () {
+            if (button.textContent === " turn on") {
+                bulbimg.src = "pic_bulbon.gif";
+                button.textContent = " turn off";
+            } else {
+                bulbimg.src = "pic_bulboff.gif";
+                button.textContent = " turn on";
+            }
+        });</script>
+
+</body>
+
+</html>
